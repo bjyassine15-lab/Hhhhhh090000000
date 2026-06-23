@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gemini Live Voice",
+  "description": "A real-time bidirectional voice conversation assistant powered by the Gemini Live API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
